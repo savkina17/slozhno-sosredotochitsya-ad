@@ -1,45 +1,29 @@
-/*
-  Специально для светлой темы при наличии класса.
-  Здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
-*/
+.page.theme_light {
+  --text-color: var(--color-black-2, #353430);
+  --accent-color: var(--color-pink-4, #ff8dcb);
+  --brand-color: var(--color-pink-3, #ffc2e6);
+  --highlight-color: var(--color-black-2, #353430);
+  --secondary-color: var(--color-black-2, #353430);
+  --secondary-color-o-40: var(--color-black-2-o-40, #35343040);
 
-:root .theme_light {
-  --text-color: rgba(53, 52, 48, 1);
-  --background: rgba(255, 241, 247, 1) url("../images/cover-image-light.png")
-    no-repeat center / cover;
-  --accent-color: rgba(255, 0, 112, 1);
-  --accent-color-btn: rgba(53, 52, 48, 1);
-  --text-color-accent: rgba(255, 194, 230, 1);
-  --bg-color: rgba(53, 52, 48, 1);
-  --accent-color-title: rgba(255, 141, 203, 1);
-  --display-header-decor: none;
-  --color-section-title: rgba(53, 52, 48, 1);
-  --accent-color-opasity: rgba(53, 52, 48, 0.4);
+  --page-background-color: var(--color-pink-1, #fff1f7);
+  --page-background-image: url("../images/cover-image-light.png");
+
+  --rec-decor-visibility: hidden;
 }
 
 @media (prefers-color-scheme: light) {
   :root {
-    --text-color: rgba(53, 52, 48, 1);
-    --background: rgba(255, 241, 247, 1) url("../images/cover-image-light.png")
-      no-repeat center / cover;
-    --accent-color: rgba(255, 0, 112, 1);
-    --accent-color-btn: rgba(53, 52, 48, 1);
-    --text-color-accent: rgba(255, 194, 230, 1);
-    --bg-color: rgba(53, 52, 48, 1);
-    --accent-color-title: rgba(255, 141, 203, 1);
-    --display-header-decor: none;
-    --color-section-title: rgba(53, 52, 48, 1);
-    --accent-color-opasity: rgba(53, 52, 48, 0.4);
-  }
-}
+    --text-color: var(--color-black-2, #353430);
+    --accent-color: var(--color-pink-4, #ff8dcb);
+    --brand-color: var(--color-pink-3, #ffc2e6);
+    --highlight-color: var(--color-black-2, #353430);
+    --secondary-color: var(--color-black-2, #353430);
+    --secondary-color-o-40: var(--color-black-2-o-40, #35343040);
 
-@media (max-width: 1023px) {
-  .header__title {
-    text-shadow: 4px 4px 0 var(--accent-color-title);
-  }
+    --page-background-color: var(--color-pink-1, #fff1f7);
+    --page-background-image: url("../images/cover-image-light.png");
 
-  .footer__title {
-    text-shadow: 2px 2px 0 var(--accent-color-title);
+    --rec-decor-visibility: hidden;
   }
 }

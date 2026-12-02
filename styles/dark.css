@@ -1,19 +1,29 @@
-/*
-  Специально для тёмной темы при наличии класса,
-  здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
-*/
+.page.theme_dark {
+  --text-color: var(--color-pink-2, #f1b2ce);
+  --brand-color: var(--color-purple-1, #db00ff);
+  --secondary-color: var(--color-purple-2, #ff0070);
+  --secondary-color-o-40: var(--color-purple-2-o-40, #ff007040);
+  --accent-color: var(--color-purple-2, #ff0070);
+  --highlight-color: var(--color-black-1, #000028);
 
-:root .theme_dark {
-  --text-color: rgba(241, 178, 206, 1);
-  --background: rgba(0, 0, 40, 1) url("../images/cover-image-dark.png")
-    no-repeat center / cover;
-  --accent-color: rgba(255, 0, 112, 1);
-  --accent-color-btn: rgba(255, 0, 112, 1);
-  --text-color-accent: rgba(219, 0, 255, 1);
-  --bg-color: rgba(0, 0, 40, 1);
-  --accent-color-title: rgba(255, 0, 112, 1);
-  --display-header-decor: inline-flex;
-  --color-section-title: rgba(255, 0, 112, 1);
-  --accent-color-opasity: rgba(255, 0, 112, 0.4);
+  --page-background-color: var(--color-black-1, #000028);
+  --page-background-image: url("../images/cover-image-dark.png");
+
+  --rec-decor-visibility: visible;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-color: var(--color-pink-2, #f1b2ce);
+    --brand-color: var(--color-purple-1, #db00ff);
+    --secondary-color: var(--color-purple-2, #ff0070);
+    --secondary-color-o-40: var(--color-purple-2-o-40, #ff007040);
+    --accent-color: var(--color-purple-2, #ff0070);
+    --highlight-color: var(--color-black-1, #000028);
+
+    --page-background-color: var(--color-black-1, #000028);
+    --page-background-image: url("../images/cover-image-dark.png");
+
+    --rec-decor-visibility: visible;
+  }
 }
